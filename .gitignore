@@ -1,0 +1,9 @@
+# Python 暫存
+__pycache__/
+*.pyc
+
+# 每個人自己的遊戲紀錄（不要上傳）
+saves/
+leaderboard.json
+profile.json
+*.tmp
