@@ -31,7 +31,7 @@ python main.py
 |---|---|---|
 | 16x16 DungeonTileset II v1.7（角色、怪物、武器、地圖圖塊、道具） | 0x72 — https://0x72.itch.io/dungeontileset-ii | CC0 1.0|
 | 俐方體 11 號 Cubic 11（介面字型） | ACh-K — https://github.com/ACh-K/Cubic-11 | SIL Open Font License 1.1（授權全文：`assets/fonts/OFL.txt`） |
-| 音效（從 512 個中挑出 49 個） | Juhani Junkala（SubspaceAudio）「The Essential Retro Video Game Sound Effects Collection [512 sounds]」— https://opengameart.org/content/512-sound-effects-8-bit-style | CC0 1.0 |
+| 音效 | Juhani Junkala（SubspaceAudio）「The Essential Retro Video Game Sound Effects Collection [512 sounds]」— https://opengameart.org/content/512-sound-effects-8-bit-style | CC0 1.0 |
 | 背景音樂：主選單「8-bit - Truth」 | HydroGene — https://opengameart.org/content/8-bit-truth | CC0 1.0 |
 | 背景音樂：地牢「8-bit - The Quiet Spy」 | HydroGene — https://opengameart.org/content/8-bit-the-quiet-spy | CC0 1.0 |
 | 背景音樂：深淵炎魔「8-bit Danger!! Strong Boss」 | HydroGene — https://opengameart.org/content/8-bit-danger-strong-boss | CC0 1.0 |
